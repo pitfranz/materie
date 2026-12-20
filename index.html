@@ -1,6 +1,12 @@
 <!doctype html>
 <html lang="it">
 <head>
+<style>
+/* La navigazione resta su una riga. */
+body > .site-nav > .wrap { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+body > .site-nav > .wrap > * { flex-shrink: 0; white-space: nowrap; }
+body > .site-nav > .wrap > button:focus-visible { outline-offset: -3px; }
+</style>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Le mie materie</title>
