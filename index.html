@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Le mie materie</title>
+<script>try{const theme=localStorage.getItem('guida-tema');if(theme==='light'||theme==='dark')document.documentElement.dataset.theme=theme}catch{}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#ededed);--mut:light-dark(#5c5c5c,#a3a3a3);--zone:light-dark(#f2f2f0,#1c1c1c);--line:light-dark(#111,#ededed);--co:light-dark(#0038e0,#6f8dff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding-inline:max(16px,2.5vw)}
+header{border-bottom:2px solid var(--line);background:var(--zone)}header .wrap{padding-block:24px}
+h1,h2{font-weight:600;line-height:1.1;margin:0}h1{font-size:clamp(28px,3.6vw,44px);letter-spacing:-.02em}
+main{padding-block:24px 48px}.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px;padding:0;margin:0;list-style:none}li{border:2px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}h2{background:var(--ink);color:var(--bg);padding:10px 14px;font:600 16px/1.3 'IBM Plex Mono',monospace}p{padding:0 14px;color:var(--mut);margin:14px 0}nav{display:flex;flex-wrap:wrap;gap:8px;padding:0 14px 14px;margin-top:auto}a{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;border-radius:8px;border:2px solid var(--line);background:var(--bg);color:var(--ink);text-decoration:none;font-weight:600}a.primary,a:hover{background:var(--ink);color:var(--bg)}a.primary:hover{background:var(--co);border-color:var(--co);color:var(--bg)}a:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+</style>
+</head>
+<body><header><div class="wrap"><h1>Le mie materie</h1></div></header><main class="wrap"><ul class="courses">
+<li><h2>Economia IDS</h2><p>Appunti di Impresa e decisioni strategiche</p><nav aria-label="Economia IDS"><a class="primary" href="https://github.com/pitfranz/Economia-IDS">Repository GitHub</a><a href="https://pitfranz.github.io/Economia-IDS/">Apri il sito</a></nav></li>
+<li><h2>Fondamenti di informatica</h2><p>Guida di studio e simulatore di Von Neumann</p><nav aria-label="Fondamenti di informatica"><a class="primary" href="https://github.com/pitfranz/fondamenti-di-informatica">Repository GitHub</a><a href="https://pitfranz.github.io/fondamenti-di-informatica/">Apri il sito</a></nav></li>
+<li><h2>Analisi 1</h2><p>Lista degli esercizi</p><nav aria-label="Analisi 1"><a class="primary" href="https://github.com/pitfranz/Esercizi-Analisi-1">Repository GitHub</a><a href="https://pitfranz.github.io/Esercizi-Analisi-1/">Apri il sito</a></nav></li>
+</ul></main></body>
+</html>
